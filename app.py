@@ -162,7 +162,7 @@ if submit:
         try:
 
             response = requests.post(
-                f"{API_URL}/registrations",
+                f"{API_URL}/register",
                 json=data,
                 timeout=10
             )
