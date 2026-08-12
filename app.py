@@ -6,7 +6,7 @@ import requests
 # FASTAPI BACKEND URL
 # ============================================================
 
-API_URL = "https://YOUR-FASTAPI-APP.onrender.com"
+API_URL = "https://event-regestration-nrh0.onrender.com"
 
 
 # ============================================================
