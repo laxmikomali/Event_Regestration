@@ -204,7 +204,7 @@ if st.button("🔄 Load Registrations"):
     try:
 
         response = requests.get(
-            f"{API_URL}/registrations",
+            f"{API_URL}/register",
             timeout=10
         )
 
